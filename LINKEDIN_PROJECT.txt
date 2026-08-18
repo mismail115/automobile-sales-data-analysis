@@ -1,0 +1,18 @@
+Project Name:
+Automobile Sales Data Analysis & Dashboard
+
+Description:
+Analyzed historical automobile sales data using Python and Pandas to compare recession and non-recession trends, vehicle-type performance, advertising expenditure, unemployment, consumer confidence, and seasonality. Created visualizations with Matplotlib, Seaborn, and Plotly and built an interactive Dash dashboard to communicate business insights.
+
+Recommended Skills:
+Python
+Pandas
+Data Analysis
+Data Visualization
+Plotly
+
+Optional additional skills:
+Dash, Matplotlib, Seaborn, Business Analysis
+
+Suggested GitHub repository name:
+automobile-sales-data-analysis
